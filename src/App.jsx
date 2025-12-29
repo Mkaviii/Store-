@@ -1,5 +1,5 @@
 import React from "react";
-import { createBrowserRouter, RouterProvider, Outlet } from "react-router"; // ✅ Import Outlet
+import { createBrowserRouter, RouterProvider, Outlet } from "react-router-dom"; // ✅ Import Outlet
 import Products from "./pages/Products";
 import Cart from "./pages/Cart";
 import Navbar from "./components/Navbar";
